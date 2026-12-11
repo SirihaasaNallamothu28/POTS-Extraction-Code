@@ -1,12 +1,11 @@
 # POTS Extraction Code
 
-A public reference implementation of the extraction, feature engineering, and community-model portions of the POTS wearable analytics project.
+A public reference implementation of extraction and feature engineering for POTS wearable analytics.
 
 ## Contents
 
 - `scripts/extract_features.py` — parses episode journals and biosignal exports, normalizes identifiers and timestamps, matches episodes to biosignals, and derives per-user and cohort features.
-- `scripts/train_community_model.py` — combines de-identified training sources and trains a weighted ensemble of Random Forest, Gradient Boosting, and Logistic Regression classifiers.
-- `app/api/poc/analyze/route.ts` — Next.js API route that computes baselines and personalized thresholds, invokes the trained model, and provides a threshold-based fallback.
+- `app/api/poc/analyze/route.ts` — Next.js API route that computes baselines and personalized thresholds, invokes a trained model, and provides a threshold-based fallback.
 
 ## Privacy
 
