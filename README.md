@@ -12,7 +12,3 @@ A public reference implementation of extraction and feature engineering for POTS
 This repository contains source code only. It does not include participant records, raw biosignal CSV files, generated patient artifacts, credentials, or trained model binaries. The code expects these artifacts to be supplied locally and intentionally does not commit or embed them.
 
 Example local paths and generated output names in the source are integration points; they are not published datasets.
-
-## Intended Use
-
-This repository is for technical review, adaptation, and reproducibility. Clinical application requires appropriate consent, ethics oversight, validation, and security review.
