@@ -1,0 +1,17 @@
+# Local data and generated artifacts
+/data/
+public/*.json
+*.csv
+*.pdf
+
+# Credentials
+.env*
+
+# Models and Python artifacts
+*.joblib
+__pycache__/
+*.pyc
+
+# Dependencies and build output
+node_modules/
+.next/
